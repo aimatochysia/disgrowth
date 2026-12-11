@@ -216,13 +216,12 @@ export async function handlePaddleWebhook({ rawBody, signature, config, db, log 
       );
       const player = locked.rows[0];
       if (!player) {
+        // Remove the claim row so Paddle's retry is processed again once the player exists (a kept row made the retry a no-op).
         await client.query(
-          `UPDATE store_orders
-           SET effect = 'error_no_player', player_id = NULL
-           WHERE provider = 'paddle' AND provider_event_id = $1`,
+          `DELETE FROM store_orders WHERE provider = 'paddle' AND provider_event_id = $1`,
           [interpretation.providerEventId],
         );
-        log.warn?.('[store] webhook error_no_player', {
+        log.warn?.('[store] webhook missing player, will retry', {
           event: interpretation.eventName,
           discord_id: interpretation.discordId,
           order: interpretation.lemonOrderId,
@@ -286,6 +285,7 @@ export async function handlePaddleWebhook({ rawBody, signature, config, db, log 
     if (result?.duplicate) {
       return { status: 200, body: { ok: true, duplicate: true } };
     }
+    if (result?.missingPlayer) return { status: 503, body: { ok: false, error: 'player_missing_retry' } };
     await notifyWebsitePayment({ interpretation, result, env: config, log });
     return { status: 200, body: { ok: true, ...result } };
   } catch (err) {

@@ -83,7 +83,7 @@ FROM players
 WHERE discord_id = :snowflake;
 ```
 
-An order with `effect = 'error_no_player'` means someone paid without a game character. Ask them to run `/disgrowth`, then resend the event from the Paddle dashboard. Never insert a `players` row from the store; the starting Credits grant would be skipped.
+A payment for a Discord id with no game character is answered 503 and its store_orders row removed, so Paddle keeps retrying; ask the buyer to run `/disgrowth` and the next retry grants it (or resend from the Paddle dashboard). Never insert a `players` row from the store; the starting Credits grant would be skipped.
 
 ## HTTPS and nginx
 

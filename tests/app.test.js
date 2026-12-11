@@ -106,6 +106,11 @@ function mockDb({ player = null, seen = new Set(), grants = [], pending = {} } =
             });
           }
           statements.push({ text, params });
+          if (/DELETE FROM store_orders/.test(text)) {
+            seen.delete(params[0]);
+            const i = orders.findIndex((row) => row.provider_event_id === params[0]);
+            if (i >= 0) orders.splice(i, 1);
+          }
           if (/INSERT INTO store_first_purchase/.test(text)) {
             const discordId = String(params[0]);
             if (firstPurchase.has(discordId)) {
@@ -722,6 +727,35 @@ test('legacy Lemon Squeezy webhook path is gone', async () => {
     const res = await fetch(`${base}/api/webhooks/lemonsqueezy`, { method: 'POST', body: '{}' });
     assert.equal(res.status, 404);
   });
+});
+
+test('paid webhook before the player exists is retried, not lost', async () => {
+  const cfg = config();
+  const pending = { txn_6001: { discord_id: '42', sku_key: 'gold-10' } };
+  const raw = JSON.stringify({
+    event_id: 'evt_6001',
+    event_type: 'transaction.completed',
+    data: { id: 'txn_6001', items: [{ price: { id: 'pri_gold_10' } }] },
+  });
+  const sig = paddleSignature(raw, cfg.PADDLE_WEBHOOK_SECRET);
+  const seen = new Set();
+  const send = async (db) => {
+    let out;
+    await withServer(createApp({ config: cfg, db }), async (base) => {
+      const r = await fetch(`${base}/api/webhooks/paddle`, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'paddle-signature': sig },
+        body: raw,
+      });
+      out = { status: r.status, body: await r.json() };
+    });
+    return out;
+  };
+  assert.equal((await send(mockDb({ seen, pending }))).status, 503);
+  assert.equal(seen.size, 0);
+  const res = await send(mockDb({ seen, pending, player: { id: 7, discord_id: '42' } }));
+  assert.equal(res.status, 200);
+  assert.equal(res.body.applied, true);
 });
 
 test('idempotent double transaction.completed does not grant twice', async () => {
