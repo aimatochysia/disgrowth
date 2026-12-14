@@ -1287,6 +1287,35 @@ test('log out everywhere drops every session of that player', async () => {
   });
 });
 
+test('www sends you to the one host the login cookie lives on', async () => {
+  const cfg = loadConfig({
+    NODE_ENV: 'production',
+    SESSION_SECRET: 'test-session-secret-32-characters-min',
+    STORE_ORIGIN: 'https://disgrowth.net',
+    DISCORD_CLIENT_ID: 'client',
+    DISCORD_CLIENT_SECRET: 'secret',
+    DATABASE_URL: 'postgresql://u:p@db.example:5432/x',
+    PADDLE_API_KEY: 'blank',
+    PADDLE_WEBHOOK_SECRET: 'blank',
+    PADDLE_ENV: 'production',
+    PADDLE_PRICE_GOLD_10: 'pri_gold_10',
+    PADDLE_PRICE_GOLD_25: 'pri_gold_25',
+    PADDLE_PRICE_GOLD_50: 'pri_gold_50',
+    PADDLE_PRICE_GOLD_100: 'pri_gold_100',
+  });
+  const app = createApp({ config: cfg, db: mockDb() });
+  await withServer(app, async (base) => {
+    // fetch will not send a made-up Host header, so ask with node:http.
+    const { request } = await import('node:http');
+    const res = await new Promise((done, fail) =>
+      request(`${base}/store?x=1`, { headers: { host: 'www.disgrowth.net' } }, done).on('error', fail).end(),
+    );
+    res.resume();
+    assert.equal(res.statusCode, 301);
+    assert.equal(res.headers.location, 'https://disgrowth.net/store?x=1');
+  });
+});
+
 test('pages carry no inline styles and CSP drops unsafe-inline for styles', async () => {
   const cfg = config();
   const app = createApp({ config: cfg, db: mockDb() });
@@ -1295,5 +1324,9 @@ test('pages carry no inline styles and CSP drops unsafe-inline for styles', asyn
     const html = await res.text();
     assert.doesNotMatch(html, /\sstyle=/);
     assert.doesNotMatch(res.headers.get('content-security-policy') || '', /style-src[^;]*unsafe-inline/);
+    // The shop opens Paddle's overlay, which styles its frame inline.
+    const store = await fetch(`${base}/store`);
+    assert.doesNotMatch(await store.text(), /\sstyle=/);
+    assert.match(store.headers.get('content-security-policy') || '', /style-src[^;]*unsafe-inline/);
   });
 });
