@@ -1,4 +1,4 @@
-/* Disgrowth website: one warm theme. */
+/* Disgrowth website: one theme from the city banner. */
 
 /* Pixelify Sans draws 5 like S or 8, which misleads on prices: digits only come from Jersey 10 (subset, OFL, see fonts/). */
 @font-face { font-family: "Pixel Digits"; src: url("/fonts/jersey10-digits.woff2") format("woff2"); unicode-range: U+0030-0039; size-adjust: 112%; font-display: swap; }
@@ -8,22 +8,26 @@
   --notch: polygon(0 8px, 4px 8px, 4px 4px, 8px 4px, 8px 0, calc(100% - 8px) 0, calc(100% - 8px) 4px, calc(100% - 4px) 4px, calc(100% - 4px) 8px, 100% 8px, 100% calc(100% - 8px), calc(100% - 4px) calc(100% - 8px), calc(100% - 4px) calc(100% - 4px), calc(100% - 8px) calc(100% - 4px), calc(100% - 8px) 100%, 8px 100%, 8px calc(100% - 4px), 4px calc(100% - 4px), 4px calc(100% - 8px), 0 calc(100% - 8px));
   --notch-sm: polygon(0 4px, 2px 4px, 2px 2px, 4px 2px, 4px 0, calc(100% - 4px) 0, calc(100% - 4px) 2px, calc(100% - 2px) 2px, calc(100% - 2px) 4px, 100% 4px, 100% calc(100% - 4px), calc(100% - 2px) calc(100% - 4px), calc(100% - 2px) calc(100% - 2px), calc(100% - 4px) calc(100% - 2px), calc(100% - 4px) 100%, 4px 100%, 4px calc(100% - 2px), 2px calc(100% - 2px), 2px calc(100% - 4px), 0 calc(100% - 4px));
   color-scheme: light;
-  --bg: #efe6d6;
-  --bg-deep: #e4d7c2;
-  --panel: #f7f1e6;
-  --panel-a: rgba(247, 241, 230, 0.9);
-  --border: rgba(36, 30, 24, 0.14);
-  --text: #1c1814;
-  --muted: #5c5348;
-  --accent: #3f5c2a;
-  --accent-ink: #f7f1e6;
-  --gold: #9a6b14;
-  --gold-ink: #1c1814;
-  --positive: #2d6a32;
-  --negative: #b3261e;
-  --ticker-bg: rgba(28, 22, 16, 0.9);
-  --ticker-fg: rgba(255, 235, 180, 0.78);
-  --shadow: 0 10px 40px rgba(40, 28, 16, 0.08);
+  /* Colours taken from the city banner (hael 2026-12-14): cloud and haze for surfaces, city slate for text, the
+     hill's green as the accent, the window lights' yellow for Gold Bars. A logged-in player's avatar may replace
+     --accent (public/js/app.js), kept dark enough for light text on it. */
+  --bg: #dceef7;
+  --bg-deep: #c3dcea;
+  --panel: #eef7fc;
+  --panel-a: rgba(238, 247, 252, 0.88);
+  --border: rgba(45, 50, 64, 0.16);
+  --text: #20242e;
+  --muted: #4f5566;
+  --accent: #2f7d5d;
+  --accent-ink: #f2fbff;
+  --gold: #f0c93a;
+  --gold-text: #7a5f00;
+  --gold-ink: #20242e;
+  --positive: #2d7a3c;
+  --negative: #b8405e;
+  --ticker-bg: rgba(32, 36, 46, 0.92);
+  --ticker-fg: rgba(183, 226, 255, 0.85);
+  --shadow: 0 10px 40px rgba(32, 48, 64, 0.12);
 }
 
 *,
@@ -518,7 +522,7 @@ code {
 }
 
 .wallet-gold .code {
-  color: var(--gold);
+  color: var(--gold-text);
 }
 
 .wallet .balance {
