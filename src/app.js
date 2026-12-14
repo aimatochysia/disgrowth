@@ -65,6 +65,15 @@ export function createApp({ config, db, fetchImpl = fetch, shots = detectShots(r
   app.set('trust proxy', process.env.VERCEL ? true : 1);
 
 
+  // One host only: the login cookie is host-only (__Host-), so www and the bare domain were two logins (hael 2026-12-14).
+  const canonicalHost = config.production ? new URL(config.STORE_ORIGIN).host : '';
+  app.use((req, res, next) => {
+    const host = String(req.headers.host || '').toLowerCase();
+    if (canonicalHost && host === `www.${canonicalHost}` && ['GET', 'HEAD'].includes(req.method))
+      return res.redirect(301, `${config.STORE_ORIGIN}${req.originalUrl}`);
+    next();
+  });
+
   app.use(
     helmet({
       contentSecurityPolicy: {
@@ -72,7 +81,14 @@ export function createApp({ config, db, fetchImpl = fetch, shots = detectShots(r
         directives: {
           defaultSrc: ["'self'"],
           scriptSrc: ["'self'", 'https://cdn.paddle.com', 'https://sandbox-cdn.paddle.com'],
-          styleSrc: ["'self'", 'https://fonts.googleapis.com', 'https://cdn.paddle.com'],
+          // Paddle.js places its checkout frame with an inline <style>; blocked, the overlay lands unstyled bottom left
+          // (hael 2026-12-14). Only the pages that open checkout allow it; our own pages still carry no inline styles.
+          styleSrc: [
+            "'self'",
+            (req) => (/^\/(store|buy)(\/|$)/.test(req.path) ? "'unsafe-inline'" : "'self'"),
+            'https://fonts.googleapis.com',
+            'https://cdn.paddle.com',
+          ],
           fontSrc: ["'self'", 'https://fonts.gstatic.com'],
           imgSrc: ["'self'", 'https://cdn.discordapp.com', 'https://checkout-service.paddle.com', 'data:'],
           connectSrc: [
