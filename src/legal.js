@@ -26,144 +26,152 @@ const DOCS = {
     title: 'Terms of Service',
     body: `Last updated: {{DATE}}
 
-**Who we are.** These Terms are between you and **{{OPERATOR_LEGAL_NAME}}** (“Operator”, “we”). The game is offered as **Disgrowth**. Contact: {{OPERATOR_CONTACT_EMAIL}}. We do not publish a street address or country on this site.
+**Who we are.** These Terms of Service (“Terms”) form a legally binding agreement between you and **{{OPERATOR_LEGAL_NAME}}** (“Operator”, “we”, “us”, “our”). The game is offered under the name **Disgrowth**. Contact: {{OPERATOR_CONTACT_EMAIL}}.
 
-**What this site is.** This website (the “Store”) sells Gold Bars for Disgrowth. Play happens in Discord. Payments are processed by Paddle as Merchant of Record.
+**What this site is.** This website (the “Store”) sells virtual items (Gold Bars) for use exclusively within Disgrowth. Gameplay takes place on Discord. All payments, billing, and applicable indirect tax collection are processed by Paddle as our authorized Merchant of Record.
 
-**Agreement.** By logging in with Discord or completing a purchase you agree to these Terms, the Virtual Items Policy, the Refund Policy, the Cookie Policy, and the Privacy Policy. If you do not agree, do not log in or pay.
+**Agreement.** By logging in with Discord, clicking any consent or checkout checkbox, or completing a purchase, you agree to be bound by these Terms, the Virtual Items Policy, the Refund Policy, the Cookie Policy, and the Privacy Policy. If you do not agree to all of these policies, you must not log in to the Store or make a purchase.
 
-**Eligibility.** You must be allowed to use Discord under Discord’s Terms. You must be **at least 18 years old** (or the age of majority where you live, if higher) to purchase. The Store is not directed at children. We do not knowingly take payment from anyone under 18.
+**Eligibility.** You must be permitted to use Discord under Discord’s Terms of Service. You must be **at least 18 years old** (or the age of majority in your jurisdiction, if higher) to purchase from the Store. The Store is not directed at minors, and we do not knowingly accept payments from anyone under 18. By purchasing, you represent and warrant that you meet this age requirement and are legally capable of entering into a binding contract.
 
-**Your character.** Purchases attach to the Discord account you log in with. You must log in before checkout. You are responsible for that Discord account. We may refuse or reverse a grant if we cannot match the payment to a real Disgrowth character.
+**Your account and character.** Purchases are attached to the Discord account you use to log in. You must log in before checking out, and you are solely responsible for maintaining the security of your Discord account and all activity under it. We reserve the right to refuse, hold, or reverse a grant if we cannot verify a payment or match it to a valid Disgrowth character.
 
-**Not Discord.** The Store and the game are not endorsed by Discord Inc. Discord is a trademark of Discord Inc.
+**Not affiliated with Discord.** Neither the Store nor Disgrowth is endorsed by, sponsored by, or affiliated with Discord Inc. Discord is a trademark of Discord Inc.
 
-**Not Paddle’s game.** Paddle processes payment. Game rules, virtual items, and delivery in Discord are the Operator’s.
+**Paddle’s role.** Paddle acts as Merchant of Record for payment processing, billing, invoicing, and tax compliance. Game rules, virtual items, and in-game delivery on Discord are solely the Operator’s responsibility.
 
-**Licence, not ownership.** Gold Bars, Bonds, Credits, and any other in-game value are **licensed virtual items** as described in the Virtual Items Policy. They have no cash value. You may not sell, swap, or escrow them for real money. We may change, reset, or remove items when we reasonably need to operate or shut down the game.
+**License, not ownership.** Gold Bars, Bonds, Credits, and all other in-game value are **limited, revocable, non-exclusive, non-transferable licenses** as further described in the Virtual Items Policy. You acquire no ownership or property interest in any virtual items. They have no monetary or cash value and may not be sold, traded, transferred, or escrowed for real money or anything of value outside the game. We reserve the right to modify, rebalance, reset, or remove virtual items at any time as reasonably necessary to operate, update, maintain, or shut down the game.
 
-**Credits.** Credits cannot be purchased on the Store and never will be under these Terms as of the last updated date.
+**Credits.** Credits are earned and spent solely within the simulation. Credits cannot be purchased on the Store and are not sold for real money.
 
-**Gold Bars.** The Store sells Gold Bars in set packs ($10, $25, $50, $100). Bonds are not sold as a pack. Your in-game rank follows lifetime Gold Bars bought and is not sold separately.
+**Gold Bars.** The Store sells Gold Bars in fixed packs ($10, $25, $50, $100). Bonds are not sold directly as a pack. Your in-game rank reflects lifetime Gold Bars purchased and is not sold separately.
 
-**First Gold Bar purchase.** The first successful Gold Bar grant on a Discord account also delivers **as many Bonds as Gold Bars listed for that pack**, once. Later purchases are the listed Gold Bars only. Those Bonds do not add Gold Bars and do not count as Gold Bars bought. If that first grant is refunded, the matching Bonds gift can apply again. Support can also reset it on request.
+**First Gold Bar purchase bonus.** Your first successful Gold Bar purchase on a Discord account also delivers a one-time promotional bonus of **matching Bonds equal to the number of Gold Bars listed for that pack**. Subsequent purchases grant only the listed Gold Bars. Bonus Bonds do not add to your Gold Bars balance and do not count toward lifetime Gold Bars purchased. If that first purchase is refunded in full, eligibility for the matching Bonds bonus may be restored (or reset by Support at our discretion upon request).
 
-**Acceptable use.** Do not attack the Store, scrape with abusive rates, exploit webhooks, falsify Discord identity, launder payments, or use the game or Store for anything illegal. We may suspend Store access and ask that the linked character be suspended in Discord.
+**Acceptable use.** You agree not to attack, disrupt, or attempt to compromise the Store; scrape or access the Store at abusive rates; exploit bugs, pricing errors, or webhooks; falsify your Discord identity; engage in fraud or money laundering; initiate abusive or bad-faith chargebacks; or use the Store or game for any unlawful purpose. We may immediately suspend or terminate your Store access and request that your linked character be suspended in Discord without refund or liability if you violate these Terms.
 
-**Availability.** The Store and the game may be unavailable. A purchase grants virtual items in the game; it does not guarantee uptime, a particular economic outcome, or rank.
+**Availability and no guaranteed outcome.** The Store and Disgrowth may experience downtime, interruptions, or permanent discontinuation. A purchase grants a license to virtual items for entertainment within the game; it does not guarantee uptime, uninterrupted access, future availability, specific gameplay or economic outcomes, or any particular rank.
 
-**Changes.** We may change the catalog, prices for future buys, or these Terms. Continued use after notice (this site and/or Discord) counts as acceptance of the new Terms for later purchases. We will not silently convert Credits into a paid product.
+**Changes to the Store and Terms.** We may modify the catalog, adjust pricing for future purchases, or update these Terms at any time. Material changes will be posted on this site and/or announced in Discord. Your continued use of the Store after notice constitutes acceptance of the updated Terms for subsequent purchases. We will not silently convert Credits into a paid product.
 
-**Disclaimer.** THE STORE AND GAME ARE PROVIDED “AS IS”. TO THE MAXIMUM EXTENT PERMITTED BY LAW WE DISCLAIM IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS, AND NON-INFRINGEMENT. SIMULATION OUTCOMES ARE NOT FINANCIAL ADVICE.
+**Disclaimer of warranties.** TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE STORE, DISGROWTH, AND ALL VIRTUAL ITEMS ARE PROVIDED “AS IS” AND “AS AVAILABLE”, WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. DISGROWTH IS A SIMULATION FOR ENTERTAINMENT PURPOSES ONLY. NO IN-GAME VALUES, METRICS, OR OUTCOMES CONSTITUTE FINANCIAL, INVESTMENT, TAX, OR LEGAL ADVICE.
 
-**Liability cap.** TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE OPERATOR’S TOTAL LIABILITY ARISING OUT OF THE STORE OR VIRTUAL ITEMS IN ANY TWELVE-MONTH PERIOD IS LIMITED TO THE AMOUNTS YOU PAID FOR THE SPECIFIC PURCHASE GIVING RISE TO THE CLAIM (OR USD $50 IF GREATER CONSUMER RIGHTS APPLY AND CANNOT BE WAIVED). SOME PLACES DO NOT ALLOW THESE LIMITS.
+**Limitation of liability.** TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE OPERATOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, DATA, OR GOODWILL. THE OPERATOR’S TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATING TO THE STORE, THESE TERMS, OR ANY VIRTUAL ITEMS IN ANY TWELVE (12) MONTH PERIOD SHALL NOT EXCEED THE AMOUNT YOU ACTUALLY PAID FOR THE SPECIFIC PURCHASE GIVING RISE TO THE CLAIM (OR USD $50, IF HIGHER, WHERE MANDATORY CONSUMER PROTECTION RIGHTS APPLY AND CANNOT BE WAIVED). SOME JURISDICTIONS DO NOT ALLOW CERTAIN LIMITATIONS OR EXCLUSIONS OF LIABILITY, SO SOME OF THE ABOVE MAY NOT APPLY TO YOU.
 
-**Indemnity.** If you break these Terms or the law and that causes claims against us, you will cover reasonable resulting costs, to the extent permitted.
+**Indemnification.** To the fullest extent permitted by law, you agree to indemnify, defend, and hold harmless the Operator from and against any claims, damages, losses, liabilities, costs, and expenses (including reasonable legal fees) arising out of or related to your breach of these Terms, your misuse of the Store or virtual items, or your violation of any applicable law or third-party right.
 
-**Governing law.** {{GOVERNING_LAW}}
+**Force majeure.** We shall not be liable for any delay or failure to perform resulting from causes outside our reasonable control, including acts of God, internet or Discord outages, third-party platform or payment processor disruptions, cyberattacks, or governmental actions.
+
+**Severability and no waiver.** If any provision of these Terms is held to be invalid, illegal, or unenforceable by a court of competent jurisdiction, the remaining provisions shall remain in full force and effect. Our failure to enforce any right or provision of these Terms shall not be deemed a waiver of such right or provision.
+
+**Governing law.** These Terms and any disputes arising out of or related to them are governed by: {{GOVERNING_LAW}}, without regard to conflict-of-law principles, except where mandatory consumer protection laws of your country of residence apply.
 
 **Contact.** {{OPERATOR_CONTACT_EMAIL}} / {{SUPPORT_EMAIL}}.
 
-**Entire agreement.** These Terms plus the policies on this legal page are the agreement for the Store. Discord’s terms govern Discord. Paddle’s terms govern payment processing.`,
+**Entire agreement.** These Terms, together with the other policies published on this legal page, constitute the entire agreement between you and the Operator regarding the Store and supersede all prior agreements or understandings. Discord’s terms govern your use of Discord, and Paddle’s terms govern payment processing.`,
   },
+
   privacy: {
     slug: 'privacy',
     title: 'Privacy Policy',
     body: `Last updated: {{DATE}}
 
-**Controller.** {{OPERATOR_LEGAL_NAME}}. Privacy contact: {{PRIVACY_EMAIL}}. We do not publish a street address or country on this site.
+**Data controller.** {{OPERATOR_LEGAL_NAME}}. Privacy contact: {{PRIVACY_EMAIL}}. We do not publish a street address or country on this site.
 
-**What this policy covers.** This Store and how we connect purchases to your Disgrowth character. It does **not** replace Discord’s Privacy Policy or Paddle’s Privacy Policy.
+**What this policy covers.** This Privacy Policy explains how we collect, use, store, and protect information in connection with this Store and how we link purchases to your Disgrowth character. It does **not** replace Discord’s Privacy Policy or Paddle’s Privacy Policy, which govern those services independently.
 
 **Data we collect**
 
-1. **Discord profile (OAuth identify + email).** User id, username, display name, avatar hash, and email when Discord provides it (used to prefill Paddle Checkout).
-2. **Session.** An encrypted cookie so we remember who is logged in.
-3. **Game account fields we read.** Credits, Bonds, and Gold Bars — to show your account page and to apply purchases.
-4. **Payments (via Paddle webhooks).** Event type, order and variant ids, the Discord id and pack you checked out with, status, and related timestamps. Paddle collects your payment card, billing address, and email as Merchant of Record. We do not see your full card number. Stored webhook JSON is redacted (email, card last four, and IP stripped).
-5. **Logs.** IP address, browser, URL, time, error codes — security and debugging, retained {{LOG_RETENTION_DAYS}} days unless needed for fraud.
+1. **Discord profile (OAuth identify + email).** Your Discord user ID, username, display name, avatar hash, and email address (when provided by Discord, used solely to prefill Paddle Checkout and link your order).
+2. **Session data.** An encrypted session cookie used to keep you authenticated on the Store.
+3. **Game account fields.** Your Credits, Bonds, and Gold Bars balances, read in order to display your account status and apply purchased grants.
+4. **Payment and consent records (via Paddle webhooks and checkout).** Event type, order and variant IDs, the Discord ID and pack selected at checkout, payment status, timestamps, and records of your checkout acknowledgments (such as age confirmation, Terms acceptance, and EU/UK immediate delivery consent). Paddle collects your payment card, billing address, and email as Merchant of Record; we never see your full card number. Stored webhook payloads are redacted (email, card last four digits, and IP address are stripped).
+5. **Server and security logs.** IP address, browser details, requested URL, timestamp, and error codes, collected for security, abuse prevention, and debugging. These are retained for {{LOG_RETENTION_DAYS}} days unless required longer to investigate fraud, chargebacks, or security incidents.
 
-**Why.** Operate the Store, authenticate you, deliver virtual items, prevent fraud, meet accounting and tax cooperation with the Merchant of Record, and answer support.
+**How we use your data.** We use this information strictly to operate the Store, authenticate you, deliver virtual items, prevent fraud and abuse, maintain evidence of legal consent and transactions, fulfill accounting and tax obligations with our Merchant of Record, and respond to support requests.
 
-**Legal bases (where GDPR-style rules apply).** Contract (deliver the item you bought), legitimate interests (security, fraud), consent (only if we ever add non-essential cookies — the session cookie is strictly necessary), legal obligation (if a regulator lawfully asks).
+**Legal bases (where GDPR, UK GDPR, or similar laws apply).** Contract performance (delivering items you purchased), legitimate interests (security, fraud prevention, defending legal claims, and maintaining Store integrity), consent (only if non-essential cookies are ever introduced; our session cookie is strictly necessary), and legal obligation (complying with lawful tax, accounting, or regulatory requests).
 
-**Sharing.** Paddle (payment). Hosting and database providers processing on our instructions. Discord (you log in there). We do not sell personal information.
+**Sharing of data.** We share personal data only as necessary with Paddle (payment processing and Merchant of Record compliance), our hosting and database providers (processing solely on our instructions), and Discord (for OAuth authentication). We may also disclose information if required by law, subpoena, or to protect our legal rights. We do not sell your personal information.
 
-**International transfers.** Hosting may be outside your country. {{TRANSFER_MECHANISM}}.
+**International transfers.** Our hosting infrastructure and service providers may be located outside your country of residence. {{TRANSFER_MECHANISM}}.
 
-**Retention.** Session: {{SESSION_DAYS}} days idle. Order records: duration of the game plus {{ORDER_RETENTION_YEARS}} years for accounting. Game character row: until you ask for deletion **and** we can process it without breaking legal holds.
+**Retention.** Session cookies expire after {{SESSION_DAYS}} days of inactivity. Order and consent records are retained for the lifetime of the game plus {{ORDER_RETENTION_YEARS}} years for accounting, tax, and dispute-resolution purposes. Game character records are retained until you request deletion **and** we are able to fulfill the request without violating legal holds or accounting obligations.
 
-**Your rights.** Depending on where you live: access, correction, deletion, restriction, portability, objection, withdrawal of consent, and a complaint to a supervisory authority. To use them: {{PRIVACY_EMAIL}}. We may need to verify your Discord identity.
+**Your rights.** Depending on your jurisdiction, you may have the right to access, correct, delete, restrict, or port your personal data, object to processing, withdraw consent (where applicable), and lodge a complaint with a data protection supervisory authority. To exercise these rights, email {{PRIVACY_EMAIL}}. We may need to verify your Discord identity before processing your request.
 
-**Children.** Store purchases are 18+. We do not knowingly collect payment data from children. If you believe we have, contact {{PRIVACY_EMAIL}}.
+**Children.** Store purchases are strictly for individuals aged 18 and older (or the age of majority in your jurisdiction). We do not knowingly collect payment or Store data from children. If you believe a minor has provided personal data to us, please contact {{PRIVACY_EMAIL}} immediately so we can remove it.
 
-**California.** We do not sell or share personal information as those words are used in CCPA/CPRA for cross-context advertising. This version of the Store has no advertising pixels.
+**California privacy rights.** We do not sell or share personal information (as those terms are defined under the CCPA/CPRA) for cross-context behavioral advertising. This version of the Store does not use advertising pixels.
 
-**Security.** HTTPS, signed payment webhooks, and restricted database credentials. No method is 100% secure.
+**Security.** We implement reasonable technical and organizational measures, including HTTPS encryption, signed payment webhooks, and restricted database credentials. However, no method of electronic transmission or storage is 100% secure, and we cannot guarantee absolute security.
 
-**Changes.** We will update this chapter and the “last updated” date.`,
+**Changes.** We may update this Privacy Policy from time to time and will update the “Last updated” date at the top of this policy.`,
   },
+
   refunds: {
     slug: 'refunds',
     title: 'Refund Policy',
     body: `Last updated: {{DATE}}
 
-Payments are charged by **Paddle** as Merchant of Record. Chargebacks go through them; contacting us first is faster.
+All payments are charged and processed by **Paddle** as our Merchant of Record. Chargebacks and payment disputes are handled through Paddle; however, contacting us directly first is usually the fastest way to resolve an issue.
 
-**Gold Bars — two-hour unused window.** You may request a refund of a Gold Bar pack if **both** of the following are true:
+**Gold Bars — two-hour unused window.** You may request a refund for a Gold Bar pack if **both** of the following conditions are met:
 
-1. You ask within **two (2) hours** of the purchase; and
-2. The Gold Bars from that purchase are still in your Gold Bars wallet — they have not been converted to Bonds or otherwise used.
+1. You submit your refund request within **two (2) hours** of completing the purchase; and
+2. The Gold Bars from that purchase remain unused in your Gold Bars wallet and have not been converted to Bonds or otherwise spent.
 
-If more than two hours have passed, we cannot refund. If the Gold Bars have already been converted or spent, we cannot refund. We treat a pack as used if your Gold Bars balance is below the amount actually granted for that purchase (listed Gold Bars, not a first-purchase Bonds gift). Wallet floors at zero — a reversal will not put the account into negative Gold Bars or Bonds.
+If more than two (2) hours have elapsed, or if any portion of the Gold Bars from that purchase has been converted or spent, we cannot grant a discretionary refund. A pack is treated as used if your current Gold Bars balance is below the amount actually granted for that purchase (counting listed Gold Bars only, not a first-purchase Bonds bonus). Wallet balances floor at zero — a reversal will not place an account into negative Gold Bars or Bonds.
 
-**First-purchase Bonds.** If we refund the grant that used your first-purchase matching Bonds, that Discord account can receive the matching Bonds gift again on a later purchase. Refunding a later purchase does not restore the Bonds gift.
+**First-purchase Bonds bonus.** If we refund the purchase that triggered your first-purchase matching Bonds bonus, that Discord account may become eligible to receive the bonus again on a later purchase. Refunding any subsequent purchase does not restore the bonus.
 
-**Chargebacks.** If you chargeback after receiving items, we may disable Store access and game perks and dispute with the Merchant of Record.
+**EU/UK consumer cooling-off rights.** Under applicable EU and UK consumer protection laws, buyers normally have a 14-day statutory right to withdraw from online purchases. However, this right is waived for digital content that is not supplied on a tangible medium **if** you expressly request immediate delivery before the 14-day period expires and acknowledge that you lose your right to withdraw once delivery begins. Our checkout presents a separate, unchecked-by-default checkbox to collect this explicit consent before payment. Where mandatory applicable law nonetheless requires a refund, we will comply and reverse any corresponding virtual items in accordance with this policy.
 
-**EU/UK consumer cooling-off.** Many places let you withdraw from digital content **unless** you consented to immediate delivery and acknowledged that you lose the withdrawal right. Our checkout checkboxes include that acknowledgement. Where the law still forces a refund, we will comply and reverse what we can under this policy.
+**Chargebacks and payment disputes.** Initiating a chargeback or payment dispute after receiving virtual items (especially without contacting support first) may result in immediate suspension of your Store access and in-game perks while we dispute the claim with the Merchant of Record using our delivery and consent logs.
 
-**How to ask.** Email {{SUPPORT_EMAIL}} in a way we can match to your Discord account, with the Paddle order email or order id. We aim to answer in {{SLA_DAYS}} business days.
+**How to request a refund.** Email {{SUPPORT_EMAIL}} with your Paddle order email or order ID and sufficient information for us to verify your Discord account. We aim to respond within {{SLA_DAYS}} business days.
 
-**Paddle.** Their buyer terms also apply to the payment contract.`,
+**Paddle buyer terms.** Paddle’s buyer terms and refund policies also apply to your payment contract as Merchant of Record.`,
   },
+
   cookies: {
     slug: 'cookies',
     title: 'Cookie Policy',
     body: `Last updated: {{DATE}}
 
-**Strictly necessary.** After Discord login we set an encrypted **session cookie** (httpOnly, Secure, SameSite=Lax) so we know you are you. This is required for the Store to work. It is not advertising.
+**Strictly necessary cookies.** After you log in with Discord, we set an encrypted **session cookie** (httpOnly, Secure, SameSite=Lax) to authenticate your session. This cookie is strictly necessary for the Store to function and is not used for advertising or tracking.
 
-**OAuth.** A short-lived state cookie to prevent CSRF during Discord login.
+**OAuth state cookie.** We use a short-lived state cookie to prevent cross-site request forgery (CSRF) attacks during Discord login.
 
-**Age check.** When you answer the age question on the shop, a cookie and local storage remember your answer for one year so we do not ask on every visit.
+**Age check preference.** When you answer the age gate on the Store, a cookie and local storage entry remember your response for one year so you are not prompted on every visit.
 
-**Paddle.** Checkout may load Paddle scripts and open an overlay on this site. Paddle may set cookies on **their** domain. See their policy.
+**Paddle checkout.** Opening checkout may load Paddle scripts and display a payment overlay on this site. Paddle may set cookies on **its own** domain to process payments and prevent fraud. Please refer to Paddle’s privacy and cookie policies for details.
 
-**Analytics.** None in this version of the Store.
+**Analytics and advertising.** This version of the Store does not use analytics cookies or third-party advertising pixels.
 
-**How to control.** You can log out (clears the session) or block cookies in your browser; the Store will not stay logged in.`,
+**How to control cookies.** You can log out at any time to clear your session cookie, or block/delete cookies through your browser settings (please note that blocking strictly necessary cookies will prevent you from staying logged in or completing checkout).`,
   },
+
   'virtual-items': {
     slug: 'virtual-items',
     title: 'Virtual Items Policy',
     body: `Last updated: {{DATE}}
 
-**Licence.** Gold Bars, Bonds, Credits, and other in-game value are **limited, revocable, non-exclusive, non-transferable licences** to use features of Disgrowth. They are **not** money, e-money, deposits, securities, commodities, or crypto-assets. They cannot be redeemed with us for cash.
+**License, not property.** Gold Bars, Bonds, Credits, and any other in-game value are **limited, revocable, non-exclusive, non-transferable licenses** to access and use features within Disgrowth. They are **not** legal tender, money, e-money, deposits, securities, commodities, stored-value cards, or crypto-assets. They have no monetary value outside the game and cannot be redeemed with us for cash.
 
-**Credits.** Earned and spent inside the simulation. **Not for sale** on the Store.
+**Credits.** Credits are earned and spent solely inside the simulation. They are **not sold** on the Store.
 
-**Bonds.** Earned and spent in Discord. The Store does not sell Bonds. The first Gold Bar purchase on a Discord account grants **as many Bonds as Gold Bars in that pack**, once. Gold Bars convert **to** Bonds in Discord at 1:1. Conversion is one-way. Never Bonds into Gold Bars. Never either into Credits.
+**Bonds.** Bonds are earned and spent in Discord and are not sold directly on the Store. Your first successful Gold Bar purchase on a Discord account grants a one-time promotional bonus of **Bonds equal to the number of Gold Bars in that pack**. In Discord, Gold Bars may be converted **to** Bonds at a 1:1 ratio. This conversion is strictly one-way: Bonds can never be converted into Gold Bars, and neither Bonds nor Gold Bars can ever be converted into Credits.
 
-**Gold Bars.** The premium wallet sold on this Store. Some in-game items can only be bought with Gold Bars. Buying Gold Bars does not buy Credits. The first-purchase gift is paid in Bonds, not extra Gold Bars.
+**Gold Bars.** Gold Bars are the premium virtual currency licensed via this Store. Certain in-game items can only be acquired using Gold Bars. Purchasing Gold Bars does not purchase Credits, and any first-purchase bonus is delivered in Bonds rather than extra Gold Bars.
 
-**No secondary market.** You may not sell accounts, Gold Bars, or Bonds for real money. We may reclaim items obtained that way.
+**No secondary market or real-money trading.** You may not sell, buy, trade, auction, gift for payment, or transfer Discord accounts, Gold Bars, or Bonds for real money or real-world value. We reserve the right to revoke, reclaim, or suspend any accounts or virtual items obtained through unauthorized transactions.
 
-**Changes and shutdown.** We may rebalance numbers, close the game, or wipe wallets. If we shut down for good we are not required to cash out. We may offer goodwill at our discretion.
+**Modifications, rebalancing, and shutdown.** We reserve the right to rebalance game mechanics and virtual item values, wipe or reset wallets, or temporarily or permanently shut down Disgrowth at any time. If we permanently shut down the game, we have no obligation to refund or cash out unused virtual items, though we may offer goodwill compensation at our sole discretion.
 
-**Bugs and exploits.** Items from bugs may be removed.
+**Bugs, errors, and exploits.** Any virtual items obtained through bugs, glitches, pricing errors, webhook exploits, or unauthorized activity may be removed or reversed without compensation.
 
-**Taxes.** You are responsible for taxes on your side except where Paddle collects as Merchant of Record.`,
+**Taxes.** You are responsible for any applicable taxes on your side, except where Paddle collects and remits them as Merchant of Record.`,
   },
 };
 
