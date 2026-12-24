@@ -47,7 +47,7 @@ Pages render without a database or Paddle keys. Checkout, login, and wallets tur
 
 1. The player logs in with Discord (`identify email`). The cookie holds only a random id; the session itself is a `store_sessions` row (hashed id), so logout and "log out everywhere" revoke it on the server.
 2. `/buy/:sku` requires an existing `players` row. The store never creates players, because the bot pays starting Credits when it creates a character.
-3. After the age and terms checkboxes, the server creates the Paddle transaction for the logged-in player and stores a `pending_orders` row. The overlay opens that transaction by id; without JavaScript the server redirects to Paddle instead.
+3. After the four consent checkboxes (age, terms, immediate delivery, no cash value), the server creates the Paddle transaction for the logged-in player and stores a `pending_orders` row. The overlay opens that transaction by id; without JavaScript the server redirects to Paddle instead.
 4. On `transaction.completed`, the webhook verifies the signature, takes the Discord id and SKU from the `pending_orders` row (never from custom data; no row, no grant), records the event in `store_orders` (idempotent on the Paddle event id), and adds the catalog amount to `players.gold_bars`. The first purchase on a Discord account also adds the same number of Bonds. Patron turns on once lifetime Gold Bars bought reach 2,600.
 5. On an approved refund or chargeback (`adjustment.updated`), the grant is reversed, clamped at zero.
 

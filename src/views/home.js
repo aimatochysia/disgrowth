@@ -4,7 +4,7 @@ import { backdrop } from './backdrop.js';
 // One section per entry; the page scrolls and snaps to each over the same backdrop. The last carries the buttons.
 const COPY = [
   ['How will you live your life?', ''],
-  ['Make a home for ourself', ''],
+  ['Make a home for yourself', ''],
   ['Explore the world!', ''],
   ['And more!', ''],
 ];

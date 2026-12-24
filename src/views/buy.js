@@ -58,7 +58,11 @@ export function buyPage({ sku, user, player, inviteUrl, error = '', checkoutRead
         </label>
         <label class="check">
           <input type="checkbox" name="terms" value="yes" required />
-          <span>I agree to the <a href="/legal#terms">Terms of Service</a>, <a href="/legal#virtual-items">Virtual Items Policy</a>, and <a href="/legal#refunds">Refund Policy</a>. I want my items delivered now and understand I may lose my cooling-off withdrawal right.</span>
+          <span>I agree to the <a href="/legal#terms">Terms of Service</a>, <a href="/legal#virtual-items">Virtual Items Policy</a>, and <a href="/legal#refunds">Refund Policy</a>.</span>
+        </label>
+        <label class="check">
+          <input type="checkbox" name="delivery" value="yes" required />
+          <span>I want my items delivered right away, before the 14-day EU/UK withdrawal period ends, and I understand I lose my right to withdraw once delivery starts.</span>
         </label>
         <label class="check">
           <input type="checkbox" name="novalue" value="yes" required />

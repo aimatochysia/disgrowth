@@ -553,8 +553,8 @@ export function createApp({ config, db, fetchImpl = fetch, shots = detectShots(r
       show();
       return;
     }
-    if (!yesFlag(req.body?.age) || !yesFlag(req.body?.terms) || !yesFlag(req.body?.novalue)) {
-      show('Confirm all three checkboxes to continue.');
+    if (!['age', 'terms', 'delivery', 'novalue'].every((name) => yesFlag(req.body?.[name]))) {
+      show('Tick every checkbox to continue.');
       return;
     }
     try {
