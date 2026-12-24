@@ -967,9 +967,8 @@ test('landing and legal pages render', async () => {
     assert.equal(home.status, 200);
     const html = await home.text();
     assert.match(html, /Disgrowth/);
-    assert.match(html, /Join the Discord/);
-    assert.match(html, /Start small\. Grow something/);
-    assert.match(html, /400 CR in paper money/);
+    assert.match(html, /Join the Server/);
+    assert.match(html, /How will you live your life\?/);
     assert.equal((html.match(/class="scene-empty"/g) || []).length, 1);
     assert.match(html, /<span>8 layers, back to front · 3400 × 1200 each<\/span>/);
     assert.equal((html.match(/class="snap"/g) || []).length, 4);
@@ -1002,7 +1001,7 @@ test('landing and legal pages render', async () => {
     assert.match(legalHtml, /Terms of Service/);
     assert.match(legalHtml, /Refund Policy/);
     assert.match(legalHtml, /two \(2\) hours/);
-    assert.match(legalHtml, /as many Bonds as Gold Bars listed for that pack/);
+    assert.match(legalHtml, /matching Bonds equal to the number of Gold Bars listed for that pack/);
     assert.match(legalHtml, /First Gold Bar purchase/);
     assert.doesNotMatch(legalHtml, /double the Gold Bars/);
     assert.doesNotMatch(legalHtml, /Unlocks Patron tier 1/);
