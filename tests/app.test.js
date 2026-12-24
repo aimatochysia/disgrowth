@@ -353,10 +353,35 @@ test('POST /buy without player does not 302 to Paddle', async () => {
         cookie: sessionCookie(cfg),
         'content-type': 'application/x-www-form-urlencoded',
       },
-      body: 'age=yes&terms=yes&novalue=yes',
+      body: 'age=yes&terms=yes&delivery=yes&novalue=yes',
     });
     assert.equal(res.status, 400);
     assert.equal(res.headers.get('location'), null);
+  });
+});
+
+test('POST /buy needs every consent before Paddle is called', async () => {
+  const cfg = config();
+  const db = mockDb({ player: { id: 7, discord_id: '42' } });
+  const app = createApp({
+    config: cfg,
+    db,
+    fetchImpl: async () => {
+      throw new Error('paddle must not be called');
+    },
+  });
+  await withServer(app, async (base) => {
+    const all = ['age', 'terms', 'delivery', 'novalue'];
+    for (const missing of all) {
+      const res = await fetch(`${base}/buy/gold-10`, {
+        method: 'POST',
+        headers: { cookie: sessionCookie(cfg), 'content-type': 'application/x-www-form-urlencoded' },
+        body: all.filter((name) => name !== missing).map((name) => `${name}=yes`).join('&'),
+      });
+      assert.equal(res.status, 400, missing);
+      assert.match(await res.text(), /Tick every checkbox to continue/, missing);
+    }
+    assert.equal(db.pendingOrders.size, 0);
   });
 });
 
@@ -390,7 +415,7 @@ test('POST /buy with player creates a Paddle transaction and redirects', async (
         cookie: sessionCookie(cfg),
         'content-type': 'application/x-www-form-urlencoded',
       },
-      body: 'age=yes&terms=yes&novalue=yes',
+      body: 'age=yes&terms=yes&delivery=yes&novalue=yes',
     });
     assert.equal(res.status, 302);
     assert.equal(res.headers.get('location'), 'https://sandbox-buy.paddle.com/checkout/txn_test');
@@ -451,7 +476,7 @@ test('POST /buy retries Paddle checkout without STORE_ORIGIN when the domain is 
         cookie: sessionCookie(cfg),
         'content-type': 'application/x-www-form-urlencoded',
       },
-      body: 'age=yes&terms=yes&novalue=yes',
+      body: 'age=yes&terms=yes&delivery=yes&novalue=yes',
     });
     assert.equal(res.status, 302);
     assert.equal(res.headers.get('location'), 'https://disgrowth.vercel.app?_ptxn=txn_fallback');
@@ -478,6 +503,9 @@ test('/buy with player shows first-purchase Bonds copy', async () => {
     assert.match(html, /\+500 Bonds/);
     assert.doesNotMatch(html, /double the listed Gold Bars/);
     assert.match(html, /\/legal#refunds/);
+    assert.match(html, /<title>Gold Bars - 500 - Disgrowth<\/title>/);
+    // The Refund Policy promises the withdrawal consent its own box, empty by default.
+    assert.deepEqual([...html.matchAll(/<input type="checkbox" name="(\w+)" value="yes" required \/>/g)].map((m) => m[1]), ['age', 'terms', 'delivery', 'novalue']);
     assert.match(html, /data-paddle-overlay/);
     assert.match(html, /id="paddle-boot"/);
     assert.match(html, /Are you 18 or older/);
@@ -632,7 +660,7 @@ test('POST /buy with a foreign Origin is forbidden', async () => {
         origin: 'https://evil.example',
         'content-type': 'application/x-www-form-urlencoded',
       },
-      body: 'age=yes&terms=yes&novalue=yes',
+      body: 'age=yes&terms=yes&delivery=yes&novalue=yes',
     });
     assert.equal(res.status, 403);
     assert.equal(res.headers.get('location'), null);
@@ -664,7 +692,7 @@ test('POST /buy does not redirect to an untrusted checkout URL', async () => {
         cookie: sessionCookie(cfg),
         'content-type': 'application/x-www-form-urlencoded',
       },
-      body: 'age=yes&terms=yes&novalue=yes',
+      body: 'age=yes&terms=yes&delivery=yes&novalue=yes',
     });
     assert.equal(res.status, 400);
     assert.equal(res.headers.get('location'), null);
@@ -969,6 +997,7 @@ test('landing and legal pages render', async () => {
     assert.match(html, /Disgrowth/);
     assert.match(html, /Join the Server/);
     assert.match(html, /How will you live your life\?/);
+    assert.match(html, /Make a home for yourself/);
     assert.equal((html.match(/class="scene-empty"/g) || []).length, 1);
     assert.match(html, /<span>8 layers, back to front · 3400 × 1200 each<\/span>/);
     assert.equal((html.match(/class="snap"/g) || []).length, 4);
@@ -1012,6 +1041,7 @@ test('landing and legal pages render', async () => {
     assert.doesNotMatch(legalHtml, /Delaware/);
     const store = await fetch(`${base}/store`);
     const storeHtml = await store.text();
+    assert.match(storeHtml, /<title>Shop - Disgrowth<\/title>/);
     assert.match(storeHtml, /Gold Bars — 500/);
     assert.match(storeHtml, /Gold Bars — 1,275/);
     assert.match(storeHtml, /Gold Bars — 2,600/);
@@ -1205,7 +1235,7 @@ test('overlay POST returns the server-made transaction id and records who it is 
         accept: 'application/json',
         'content-type': 'application/x-www-form-urlencoded',
       },
-      body: 'age=yes&terms=yes&novalue=yes',
+      body: 'age=yes&terms=yes&delivery=yes&novalue=yes',
     });
     assert.equal(res.status, 200);
     assert.deepEqual(await res.json(), { transactionId: 'txn_overlay' });

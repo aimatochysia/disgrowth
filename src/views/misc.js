@@ -27,7 +27,7 @@ export function oauthContinuePage(next) {
 <head>
   <meta charset="utf-8" />
   <meta http-equiv="refresh" content="0;url=${safeAttr}" />
-  <title>Signing in…</title>
+  <title>Signing in - Disgrowth</title>
 </head>
 <body>
   <p>Signed in. <a href="${safeAttr}">Continue</a></p>

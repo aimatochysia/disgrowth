@@ -61,7 +61,8 @@ export function layout(data) {
   } = data;
 
   const year = new Date().getUTCFullYear();
-  const pageTitle = title ? `${title} — Disgrowth` : 'Disgrowth';
+  // Tab titles use a plain hyphen, also inside pack names like "Gold Bars — 500" (hael 2026-12-24).
+  const pageTitle = title ? `${title} - Disgrowth`.replaceAll('—', '-') : 'Disgrowth';
   const ownerLine = config.previewLegal ? 'Disgrowth' : config.OPERATOR_LEGAL_NAME;
   const loginNext = !path || path === '/' || path === '/login' ? '/store' : path;
 
